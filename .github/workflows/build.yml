@@ -48,6 +48,8 @@ jobs:
     needs: checkout
     runs-on: ubuntu-latest
     strategy:
+      # one broken variant must not cancel the others: we want to see which ones build
+      fail-fast: false
       matrix:
         variant:
           - em-esp32s3
