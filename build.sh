@@ -11,7 +11,7 @@ if [ -d "Tasmota" ]; then
 	echo "Directory Tasmota already installed"
 else
 	echo "Directory does exist. Cloning source from github."
-	git clone https://github.com/arendst/Tasmota.git
+	git clone --branch v16.1.0 --depth 1 https://github.com/arendst/Tasmota.git
 fi
 
 #if patch -R -p1 -s -f --dry-run < patch/xnrg_14_bl09xx.diff; then
